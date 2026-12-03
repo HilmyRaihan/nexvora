@@ -191,6 +191,6 @@ export const CONTACT_INFO = {
   whatsappDisplay: "0851-4153-7184",
   whatsappUrl:
     "https://wa.me/6285141537184?text=Halo%20Nexvora,%20saya%20tertarik%20untuk%20berdiskusi%20mengenai%20pembuatan%20website.",
-  instagramUrl: "https://www.instagram.com/p/DgGANhQyaiv/?hvrq=MTNoeDJzdnlnd3Rxaw==",
+  instagramUrl: "https://www.instagram.com/nexvora.company?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw==",
   tiktokUrl: "https://www.tiktok.com/@nexvora.company?_r=1&_t=ZS-9BeTecrarcS",
 };
