@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { CONTACT_INFO } from "@/lib/constants";
+import WarpText from "./WarpText";
 
 export default function Hero() {
   const containerRef = useRef<HTMLElement>(null);
@@ -34,9 +35,30 @@ export default function Hero() {
           <p className="hero-stagger text-xs font-semibold uppercase tracking-[0.25em] text-[#5F5F5F] mb-6">
             NEXVORA — Digital Solutions &amp; Web Development Studio
           </p>
-          <h1 className="hero-stagger font-[family-name:var(--font-display)] text-4xl sm:text-5xl md:text-6xl font-extrabold text-[#181A1F] leading-[1.1] tracking-tight">
-            Turning Ideas Into Real Solutions.
-          </h1>
+          <WarpText
+            as="h1"
+            className="hero-stagger text-[#181A1F] font-[family-name:var(--font-display)]"
+            text={"Turning Ideas\nInto Real Solutions."}
+            textAlign="left"
+            warpStrength={0.08}
+            warpScale={1.7}
+            speed={0.55}
+            lens="bulge"
+            pointerInfluence={0.42}
+            pointerStrength={0.38}
+            refraction={0.018}
+            chromatic={0.35}
+            idleDrift={0.2}
+            ripple
+            clickRipple
+            intro
+            fontSize="116px"
+            fontWeight={800}
+            style={{ height: "320px" }}
+            fontFamily="inherit"
+            letterSpacing="-0.06em"
+            lineHeight={0.9}
+          />
           <div className="hero-stagger mt-6 h-[3px] w-20 bg-[#181A1F]" />
           <p className="hero-stagger mt-6 text-base md:text-lg text-[#5F5F5F] max-w-2xl leading-relaxed">
             We help businesses build their digital presence through modern websites, creative design, and affordable digital solutions.

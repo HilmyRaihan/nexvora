@@ -41,9 +41,9 @@ export default function Navbar() {
           <Image
             src="/logo/nexvora-logo.png"
             alt="NEXVORA Logo"
-            width={160}
-            height={64}
-            className="h-14 w-auto object-contain scale-125 origin-left"
+            width={80}
+            height={32}
+            className="h-8 w-auto object-contain scale-125 origin-left"
             priority
           />
         </a>
