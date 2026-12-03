@@ -159,8 +159,26 @@ export const WORK_PROCESS = [
   },
 ];
 
-// Isi dengan data founder asli saat foto & biodata sudah siap
+// Isi dengan data tim asli saat foto & biodata sudah siap
 export const TEAM_MEMBERS = [
+  {
+    name: "Donatus Elmedad Handoyo",
+    role: "CEO",
+    bio: "",
+    image: "/images/team/donatus-elmedad-handoyo.webp",
+  },
+  {
+    name: "Ahmad Tsaqib Karim",
+    role: "Finance Manager",
+    bio: "",
+    image: "/images/team/ahmad-tsaqib-karim.webp",
+  },
+  {
+    name: "Hilmy Raihan Alhifari",
+    role: "Manager IT",
+    bio: "",
+    image: "/images/team/hilmy-raihan-alhifari.webp",
+  },
   {
     name: "Founder 01",
     role: "Position / Role",
