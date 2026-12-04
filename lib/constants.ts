@@ -180,6 +180,12 @@ export const TEAM_MEMBERS = [
     image: "/images/team/hilmy-raihan-alhifari.webp",
   },
   {
+    name: "Farah Fadhilah",
+    role: "Marketing Manager",
+    bio: "",
+    image: "/images/team/farah-fadhilah.webp",
+  },
+  {
     name: "Founder 01",
     role: "Position / Role",
     bio: "Tambahkan deskripsi singkat peran dan keahlian founder sesuai dokumen resmi Nexvora.",
